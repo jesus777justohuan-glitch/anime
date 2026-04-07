@@ -1,0 +1,175 @@
+ * { margin: 0; padding: 0; box-sizing: border-box; scroll-behavior: smooth; }
+
+        body {
+            font-family: 'Segoe UI', sans-serif;
+            color: #000000;
+            background-color: #ffffff;
+            line-height: 1.6;
+            text-align: center;
+        }
+
+        /* --- LÓGICA DE "NUEVA PESTAÑA" PARA EL QR --- */
+        #pago-qr {
+            display: none;
+            min-height: 100vh;
+            background-color: #ffffff;
+            padding: 50px 20px;
+        }
+
+        #pago-qr:target {
+            display: block;
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            z-index: 9999;
+        }
+
+        #pago-qr:target ~ header, 
+        #pago-qr:target ~ section, 
+        #pago-qr:target ~ footer {
+            display: none;
+        }
+
+        .pago-contenedor {
+            max-width: 400px;
+            margin: 0 auto;
+            border: 2px solid #00f2ff;
+            padding: 40px;
+            border-radius: 20px;
+        }
+
+        .qr-img {
+            width: 250px;
+            height: 250px;
+            margin: 20px auto;
+            border: 5px solid #000000;
+            display: block;
+        }
+
+        .btn-volver {
+            display: inline-block;
+            margin-top: 20px;
+            padding: 10px 20px;
+            background: #000000;
+            color: #00f2ff;
+            text-decoration: none;
+            font-weight: bold;
+            border-radius: 5px;
+        }
+
+        /* --- ESTILOS DE ESTRUCTURA (SIN FLEX/GRID) --- */
+        .clearfix::after { content: ""; clear: both; display: table; }
+
+        header {
+            padding: 15px 8%;
+            background: #ffffff;
+            border-bottom: 2px solid #00f2ff;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            text-align: left;
+        }
+
+        .logo-area { display: inline-block; vertical-align: middle; width: 45%; }
+        .logo-area h1 { font-size: 1.4rem; color: #000000; text-transform: uppercase; font-weight: 900; }
+        .logo-area p { font-size: 0.8rem; color: #00f2ff; font-weight: bold; }
+
+        nav { display: inline-block; vertical-align: middle; width: 50%; text-align: right; }
+        nav ul { list-style: none; }
+        nav ul li { display: inline-block; margin-left: 20px; }
+        nav ul li a { text-decoration: none; color: #000000; font-weight: bold; font-size: 0.9rem; }
+        nav ul li a:hover { color: #00f2ff; }
+
+        .hero { background-color: #000000; color: #ffffff; min-height: 500px; text-align: left; }
+        .hero-text { display: inline-block; width: 50%; padding: 100px 5%; vertical-align: middle; }
+        .hero-text h2 { font-size: 3.5rem; color: #00f2ff; line-height: 1; margin-bottom: 15px; }
+        .hero-text .fecha { font-size: 1.5rem; margin-bottom: 25px; display: block; color: #ffffff; font-weight: bold; }
+
+        .hero-img {
+            display: inline-block; width: 49%; height: 500px; vertical-align: middle;
+            background: linear-gradient(to right, #000000, transparent), url('https://images.unsplash.com/photo-1541562232579-512a21360020?q=80&w=800');
+            background-size: cover; background-position: center;
+        }
+
+        .btn-cta {
+            display: inline-block; background: #00f2ff; color: #000000; padding: 15px 35px;
+            text-decoration: none; font-weight: 900; border-radius: 5px; text-transform: uppercase; transition: 0.3s;
+            cursor: pointer; border: none; font-family: inherit;
+        }
+        .btn-cta:hover { transform: scale(1.05); background: #ffffff; color: #000000; }
+
+        section { padding: 80px 10%; }
+        .titulo-seccion { font-size: 2.2rem; margin-bottom: 40px; color: #000000; border-bottom: 4px solid #00f2ff; display: inline-block; }
+        
+        /* GALERÍA */
+        .galeria-contenedor { font-size: 0; } 
+        .galeria-item {
+            display: inline-block; width: calc(25% - 10px); margin: 5px; position: relative;
+            overflow: hidden; border-radius: 8px; height: 200px; border: 2px solid #000000; font-size: 1rem;
+        }
+        .galeria-item img { width: 100%; height: 100%; object-fit: cover; transition: transform 0.5s ease; }
+        .galeria-item:hover img { transform: scale(1.1); }
+
+        .sobre { background: #f0f0f0; }
+        
+        .actividades-contenedor { text-align: center; font-size: 0; }
+        .act-card {
+            display: inline-block; width: 250px; margin: 15px; background: white;
+            padding: 30px; border: 1px solid #000000; border-bottom: 5px solid #00f2ff; vertical-align: top;
+            font-size: 1rem;
+        }
+        .act-card i { font-size: 2.5rem; color: #000000; margin-bottom: 15px; }
+
+        /* TABLA CRONOGRAMA */
+        .cronograma-tabla {
+            width: 100%;
+            max-width: 800px;
+            margin: 0 auto;
+            border-collapse: collapse;
+            background: #ffffff;
+            border: 2px solid #000000;
+        }
+        .cronograma-tabla th { background: #000000; color: #00f2ff; padding: 15px; }
+        .cronograma-tabla td { padding: 12px; border: 1px solid #eeeeee; text-align: left; }
+
+        /* ESPACIOS */
+        .espacios-contenedor { font-size: 0; margin-top: 20px; }
+        .espacio-bloque {
+            display: inline-block;
+            width: 45%;
+            margin: 2%;
+            padding: 25px;
+            background: #ffffff;
+            border: 2px dashed #00f2ff;
+            vertical-align: top;
+            text-align: left;
+            font-size: 1rem;
+        }
+        .espacio-bloque h4 { color: #000000; border-bottom: 2px solid #000000; margin-bottom: 10px; padding-bottom: 5px; }
+        .espacio-bloque ul { list-style: square; padding-left: 20px; }
+
+        .ubicacion { background: #f0f0f0; }
+        .mapa-contenedor { margin: 30px auto 0; max-width: 900px; border-radius: 15px; overflow: hidden; border: 3px solid #000000; }
+        .mapa-img { width: 100%; height: 350px; object-fit: cover; display: block; }
+
+        .form-registro {
+            max-width: 500px;
+            margin: 0 auto;
+            text-align: left;
+            background: #f9f9f9;
+            padding: 30px;
+            border: 2px solid #000000;
+            border-radius: 10px;
+        }
+        .form-group { margin-bottom: 15px; }
+        .form-group label { display: block; font-weight: bold; margin-bottom: 5px; }
+        .form-group input { width: 100%; padding: 10px; border: 1px solid #ccc; border-radius: 5px; }
+
+        footer { background: #000000; color: white; padding: 50px 10%; }
+        .redes a { font-size: 2.2rem; margin: 0 15px; color: #00f2ff; text-decoration: none; }
+
+        @media (max-width: 768px) {
+            .logo-area, nav, .hero-text, .hero-img, .galeria-item, .act-card, .espacio-bloque { width: 100% !important; display: block; margin: 10px 0; text-align: center; }
+            .hero-img { display: none; }
+        }

@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Anime Fest Chuquiago 2026</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="stylesheet" href="estilos.css">
+</head>
+<body id="inicio">
+
+    <section id="pago-qr">
+        <div class="pago-contenedor">
+            <h2>Finalizar Registro</h2>
+            <p>Escanea el código QR para realizar el pago de la entrada</p>
+            <img src="https://api.qrserver.com/v1/create-qr-code/?size=250x250&data=AnimeFest2026" alt="QR" class="qr-img">
+            <p style="font-size: 1.2rem; font-weight: bold;">Monto: 50 BS</p>
+            <a href="#inicio" class="btn-volver">← Cancelar y Volver</a>
+        </div>
+    </section>
+
+    <header class="clearfix">
+        <div class="logo-area">
+            <h1>Anime Fest 2026</h1>
+            <p>Edición Chuquiago</p>
+        </div>
+        <nav>
+            <ul>
+                <li><a href="#sobre">Evento</a></li>
+                <li><a href="#cronograma">Horarios</a></li>
+                <li><a href="#espacios">Espacios</a></li>
+                <li><a href="#galeria">Galería</a></li>
+                <li><a href="#ubicacion">Lugar</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section class="hero clearfix">
+        <div class="hero-text">
+            <h2>Anime Weekend 2026</h2>
+            <span class="fecha">Sábado 18 y Domingo 19 de Abril</span>
+            <p style="margin-bottom: 30px;">Horario: 10:00 a 21:00</p>
+            <a href="#registro" class="btn-cta">¡Compra tu entrada!</a>
+        </div>
+        <div class="hero-img"></div>
+    </section>
+
+    <section id="sobre" class="sobre">
+        <h3 class="titulo-seccion">Sobre el Evento</h3>
+        <p>Una organización juvenil realizará el evento de anime más esperado en el Centro de Convenciones Chuquiago Marka de la ciudad de La Paz.</p>
+    </section>
+
+    <section id="cronograma">
+        <h3 class="titulo-seccion">Cronograma del Evento</h3>
+        <table class="cronograma-tabla">
+            <thead>
+                <tr>
+                    <th>Hora</th>
+                    <th>Actividad</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr><td>10:00</td><td>Apertura de puertas y bienvenida</td></tr>
+                <tr><td>12:00</td><td>Karaoke Anime y dinámicas</td></tr>
+                <tr><td>14:00</td><td>Talleres temáticos</td></tr>
+                <tr><td>16:00</td><td>Presentación de invitados especiales</td></tr>
+                <tr><td>18:00</td><td>Concurso Cosplay principal</td></tr>
+                <tr><td>21:00</td><td>Cierre del evento</td></tr>
+            </tbody>
+        </table>
+    </section>
+
+    <section id="espacios" class="sobre">
+        <h3 class="titulo-seccion">Distribución de Espacios</h3>
+        <div class="espacios-contenedor">
+            <div class="espacio-bloque">
+                <h4>Salón Verde</h4>
+                <ul>
+                    <li>Proyección de openings</li>
+                    <li>Presentación de invitados</li>
+                </ul>
+            </div>
+            <div class="espacio-bloque">
+                <h4>Edificio Amarillo</h4>
+                <ul>
+                    <li>Concurso cosplay</li>
+                    <li>Zona gamer</li>
+                    <li>Stands de ilustración y Merchandising</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <section id="galeria">
+        <h3 class="titulo-seccion">Galería del Evento</h3>
+        <div class="galeria-contenedor">
+            <div class="galeria-item"><img src="img/how-to-watch-dragon-ball-in-order-series-sagas-and-movies_4wtm.1280.webp" alt="Cosplay"></div>
+            <div class="galeria-item"><img src="img/ataque.jpg" alt="Gamer"></div>
+            <div class="galeria-item"><img src="img/frases-naruto-small-16_9.jpg" alt="Naruto"></div>
+            <div class="galeria-item"><img src="img/pica.jpg" alt="Pikachu"></div>
+        </div>
+    </section>
+
+    <section id="ubicacion" class="ubicacion">
+        <h3 class="titulo-seccion">Lugar del evento</h3>
+        <p><strong>Centro de Convenciones Chuquiago Marka</strong></p>
+        <p>Bajo Següencoma, La Paz - Bolivia</p>
+        <div class="mapa-contenedor">
+            <img src="img/message-407360344-11155166362867317476.png" alt="Mapa" class="mapa-img">
+            <div style="background: #000000; color: #00f2ff; padding: 10px; font-weight: bold;">Ubicación Referencial</div>
+        </div>
+    </section>
+
+    <section id="registro">
+        <h3 class="titulo-seccion">¡Asegura tu lugar!</h3>
+        <p style="font-size: 1.2rem; margin-bottom: 25px;">Costo de ingreso: <strong>50 BS</strong></p>
+        
+        <form action="#pago-qr" class="form-registro">
+            <div class="form-group">
+                <label for="nombre">Nombre Completo:</label>
+                <input type="text" id="nombre" name="nombre" placeholder="Ej. Juan Pérez">
+            </div>
+            <div class="form-group">
+                <label for="email">Correo Electrónico:</label>
+                <input type="email" id="email" name="email" placeholder="ejemplo@correo.com">
+            </div>
+            <div style="text-align: center; margin-top: 20px;">
+                <button type="submit" class="btn-cta" style="background: #000000; color: #00f2ff; width: 100%;">
+                    Enviar Registro y Pagar
+                </button>
+            </div>
+        </form>
+    </section>
+
+    <footer>
+        <div class="redes">
+            <a href="#"><i class="fab fa-facebook"></i></a>
+            <a href="#"><i class="fab fa-instagram"></i></a>
+            <a href="#"><i class="fab fa-tiktok"></i></a>
+        </div>
+        <p style="margin-top: 20px;">Contacto: info@animefestchuquiago.com | La Paz, Bolivia</p>
+    </footer>
+
+</body>
+</html>
